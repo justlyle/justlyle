@@ -2,7 +2,7 @@
 
 🔧 Hello everyone, 
 
-I'm Nathan, and I’m currently a student majoring in Artificial Intelligence. 
+I'm Lyle, and I’m currently a student majoring in Artificial Intelligence. 
 
 
 🛠 My primary research interest lies in the field of AI Agents 
